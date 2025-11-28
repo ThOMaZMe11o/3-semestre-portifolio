@@ -4,14 +4,14 @@ import AboutMe from "./pages/AboutMe"
 import Project from "./pages/Project"
 import Experience from "./pages/Experience"
 
-export function App() {
+export default function App() {
   return (
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<AboutMe />} />
         <Route path="/projects" element={<Project />} />
-        <Route path="/contact" element={<Experience />} />
+        <Route path="/experience" element={<Experience />} />
       </Routes>
     </BrowserRouter>
   )
