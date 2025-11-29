@@ -8,10 +8,18 @@ export default function Home() {
       <main className="pt-20">
         <section className="flex items-center justify-center min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100">
           <div className="text-center px-4">
-            <h1 className="text-5xl font-bold text-gray-800 mb-4">Olá, eu sou [Seu Nome]</h1>
-            <p className="text-xl text-gray-600 mb-8">Desenvolvedor Full Stack | Criador de Experiências Digitais</p>
+            <div className="mb-6">
+              <img 
+                src="/foto.jpg" 
+                alt="Thomas Mello" 
+                className="w-32 h-32 rounded-full mx-auto border-4 border-white shadow-lg object-cover"
+              />
+            </div>
+            <h1 className="text-5xl font-bold text-gray-800 mb-4">Thomaz Feitosa de Mello</h1>
+            <p className="text-xl text-gray-600 mb-4">Estudante de Desenvolvimento de Software Multiplataforma</p>
+            <p className="text-lg text-gray-500 mb-8">3º Semestre | Fatec São José Dos Campos</p>
             <button className="bg-blue-600 text-white px-8 py-3 rounded-full hover:bg-blue-700 transition-colors">
-              Ver Meus Trabalhos
+              <a href="/projects">Ver Meus Trabalhos</a>
             </button>
           </div>
         </section>

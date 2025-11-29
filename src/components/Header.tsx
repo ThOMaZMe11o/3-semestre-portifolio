@@ -5,7 +5,7 @@ export default function Header() {
   return (
     <header className="bg-white shadow-md fixed top-0 left-0 right-0 z-10">
       <nav className="container mx-auto px-4 py-4 flex justify-between items-center">
-        <div className="text-xl font-bold text-gray-800">Portfolio</div>
+        <div className="text-xl font-bold text-gray-800">Portifolio</div>
         <ul className="flex space-x-6">
           <li>
             <Link to="/" className="flex items-center space-x-1 text-gray-700 hover:text-blue-600 transition-colors">
